@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Finder | Search High-Quality Photos</title>
+    <meta name="description" content="Search and discover high-quality free images from Unsplash">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <header class="header">
+            <h1 class="title"><i class="fas fa-camera"></i> Image Finder</h1>
+            <p class="subtitle">Discover high-quality free images from Unsplash</p>
+        </header>
+        
+        <div class="search-container">
+            <div class="search-box">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="keyword" placeholder="Search for photos, e.g., nature, mountains, cars..." 
+                       aria-label="Search for images">
+                <button id="btn" aria-label="Search">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+            <div class="search-hint">
+                <p>Try searching for: <span class="hint-tag">Nature</span> <span class="hint-tag">Technology</span> <span class="hint-tag">Food</span> <span class="hint-tag">Travel</span></p>
+            </div>
+        </div>
+        
+        <div class="loading hidden" id="loading">
+            <div class="spinner"></div>
+            <p>Loading images...</p>
+        </div>
+        
+        <div class="error-message hidden" id="error">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p id="error-text">Error loading images. Please try again.</p>
+        </div>
+        
+        <div class="results-info hidden" id="results-info">
+            <h2 id="search-results-title"></h2>
+            <p id="results-count"></p>
+        </div>
+        
+        <div class="allimg" id="allimg">
+            <!-- Images will be dynamically inserted here -->
+            <div class="empty-state" id="empty-state">
+                <i class="fas fa-images"></i>
+                <h2>Search for images to get started</h2>
+                <p>Enter a keyword above to find beautiful, high-quality photos</p>
+            </div>
+        </div>
+        
+        <button class="load-more hidden" id="load">
+            <i class="fas fa-plus"></i> Load More
+        </button>
+        
+        <footer class="footer">
+            <p>Powered by <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash API</a></p>
+            <p class="copyright">© 2023 Image Finder. All images are from Unsplash.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
